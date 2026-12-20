@@ -30,7 +30,7 @@ Technologies Used
 
 Live Demo
 
-https://YOUR-USERNAME.github.io/PixelReplay/
+ https://madhu-web-1319hee.github.io/PixelReply/
 
 How to Use
 
